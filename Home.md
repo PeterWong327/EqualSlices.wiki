@@ -49,3 +49,4 @@ user_id | integer | not null
 bill_id | integer | not null
 friend_id | integer | not null
 bill_id | integer | not null
+body | text | not null
