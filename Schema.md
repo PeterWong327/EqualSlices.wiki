@@ -1,5 +1,3 @@
-Welcome to the SplitWise_clone wiki!
-
 Users:
 
 column name|data type|details
@@ -30,6 +28,7 @@ user_id |integer|  not null
 description | text | not null
 transaction_id | integer | not null
 friend_id | integer |not null
+balance | integer | not null
 
 Transactions:
 
@@ -39,6 +38,8 @@ id |integer | not null, primary key
 user_id | integer | not null
 bill_id | integer | not null
 friend_id | integer | not null
+description | text | not null
+date | date| not null
 
 Comments:
 
