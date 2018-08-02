@@ -1,0 +1,1 @@
+Welcome to the SplitWise_clone wiki!
