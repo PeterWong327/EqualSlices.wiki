@@ -2,6 +2,8 @@ Welcome to the EqualSlices wiki!
 
 
 
-[MVP List](https://github.com/PeterWong327/SplitWise_clone/wiki/MVP-List)
+[MVP List](mvp-list)
+
+[Sample State](sample-state)
 
 [Schema](schema)
