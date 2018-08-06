@@ -1,1 +1,1 @@
-Welcome to the SplitWise_clone wiki!
+Welcome to the EqualSlices wiki!
