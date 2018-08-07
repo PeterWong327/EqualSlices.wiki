@@ -1,25 +1,26 @@
- ```entities: {
+ ```javascript
+entities: {
     users: {
       1: {
         id: 1,
         username: "homersimpson",
-        email: homer@simpsons.com,
+        email: "homer@simpsons.com",
         img_url: "https://cdn.pixabay.com/photo/2013/07/13/01/10/homer-simpsons-155238_960_720.png",
-        balance: -$100.00,
+        balance: -100.00
       },
       2: {
         id: 2,
         username: "margesimpson",
         email: marge@simpsons.com,
         img_url: "https://cdn.pixabay.com/photo/2016/01/14/20/27/fan-art-1140718_960_720.png" ,
-        balance: $50.00,
+        balance: 50.00
       },
       3: {
         id: 3,
         username: "bartsimpson",
         email: bart@simpsons.com,
         img_url: "https://cdn.pixabay.com/photo/2015/03/01/21/44/bart-655318_960_720.png",
-        balance: $50.00,
+        balance: 50.00
       }
     }
     friends: {
@@ -47,7 +48,7 @@
         description: "August allowance",
         transaction_id: 4,
         friend_id: 3,
-        bill_balance: -$50.00
+        bill_balance: -50.00
       }
     }
     transactions: {
