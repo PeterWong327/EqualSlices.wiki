@@ -40,7 +40,7 @@ entities: {
         description: "dinner",
         transaction_id: 9,
         friend_id: 2,
-        bill_balance: -$50.00
+        bill_balance: -50.00
       },
       10: {
         id: 10,
@@ -88,7 +88,7 @@ entities: {
   },
   errors: {
     login: ["Invalid username/password"],
-    bills: ["Balance cannot be $0.00"]
+    bills: ["Balance cannot be 0.00"]
     comments: ["Comment body cannot be blank"],
   },
   session: { currentUserId: 1 }
