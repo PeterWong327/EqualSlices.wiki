@@ -19,6 +19,7 @@ EqualSlices, a Splitwise clone, is an application that makes it easy to divide t
 
 * Logged in users can send a bill to a friend
 * Logged in users can see what bills they have
+* Logged in users can add/delete/update a bill
 
 **6. Transactions**
 
