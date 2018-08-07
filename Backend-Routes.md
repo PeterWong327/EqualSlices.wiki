@@ -11,7 +11,7 @@
 
 * `POST /api/friends/` - adds another user as a friend
      params: { friends: { friend_id: 1 } }
-(* `DELETE /api/friends/:id` - deletes a user as a friend)
+
 
 **`session`**
 
