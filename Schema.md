@@ -25,19 +25,20 @@ column name | data type | details
 
 * `friendee_id` references `users`
 * `friender_id` references `users`
-* index on `user_id`
+* index on `friendee_id`
+* index on `friender_id`
 
 ## `bills`
 
 column name| data type |details
 ---|---|---
 `id` |integer | not null, primary key
-`biller_id` |integer|  not null
+`biller_id` |integer|  not null, indexed, foreign_key
 `description` | text | not null
 `balance` | float | not null
 
 * `biller_id` references `users`
-* index on `user_id`
+* index on `biller_id`
 
 
 ## `transactions`
