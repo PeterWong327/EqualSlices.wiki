@@ -1,8 +1,9 @@
 Welcome to the EqualSlices wiki!
 
+# EqualSlices Design Documents
 
 
-
+[EqualSlices Live](google.com)
 
 * [MVP List](mvp-list)
 
