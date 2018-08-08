@@ -7,7 +7,10 @@
 
 * /
   * Home
-* /login
+* /user_session
   * SessionForm
 * /signup
   * SessionForm
+* /dashboard
+* /all
+* /activity
