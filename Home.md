@@ -3,7 +3,7 @@ Welcome to the EqualSlices wiki!
 # EqualSlices Design Documents
 
 
-[EqualSlices Live](google.com)
+[EqualSlices Live](https://equalslices.herokuapp.com/)
 
 * [MVP List](mvp-list)
 
